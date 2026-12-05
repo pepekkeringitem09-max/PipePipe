@@ -15,6 +15,7 @@ jobs:
           submodules: recursive
 
       - name: Update PipePipeClient to latest
+        run: |
           cd PipePipeClient
           git remote set-url origin https://github.com/${{ github.repository_owner }}/PipePipeClient.git
           git fetch origin dev
