@@ -22,7 +22,6 @@ jobs:
           git checkout -B dev origin/dev
           test -f app/src/main/java/org/schabi/newpipe/views/FloatingBottomNavView.java
 
-        run: git submodule update --remote PipePipeClient
 
       - uses: gradle/actions/wrapper-validation@v4
 
