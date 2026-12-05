@@ -1,6 +1,6 @@
 [submodule "PipePipeClient"]
 	path = PipePipeClient
-	url = https://github.com/InfinityLoop1308/PipePipeClient.git
+	url = https://github.com/pepekkeringitem09-max/PipePipeClient.git
 	branch = dev
 [submodule "PipePipeExtractor"]
 	path = PipePipeExtractor
