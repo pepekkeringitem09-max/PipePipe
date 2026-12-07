@@ -23,9 +23,12 @@ jobs:
 
       - name: Apply VeloPlay patch
         run: |
-          if [ -f veloplay_patch.zip ]; then
-            unzip -o veloplay_patch.zip -d PipePipeClient
-          fi
+          for f in veloplay_patch*.zip; do
+            if [ -f "$f" ]; then
+              unzip -o "$f" -d PipePipeClient
+            fi
+          done
+
 
       - uses: gradle/actions/wrapper-validation@v4
 
