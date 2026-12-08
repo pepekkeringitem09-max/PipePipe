@@ -28,8 +28,7 @@ jobs:
               unzip -o "$f" -d PipePipeClient
             fi
           done
-          sed -i 's/versionName .*/versionName "1.1.5"/' PipePipeClient/app/build.gradle* || true
-          sed -i 's/versionCode .*/versionCode 115/' PipePipeClient/app/build.gradle* || true
+                    sed -i 's/^\([[:space:]]*\)versionName[[:space:]].*/\1versionName "1.1.5"/' PipePipeClient/app/build.gradle || true
 
 
       - uses: gradle/actions/wrapper-validation@v4
